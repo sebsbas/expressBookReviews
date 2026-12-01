@@ -1,0 +1,2 @@
+curl localhost:5000/isbn/1
+{"message":{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}}

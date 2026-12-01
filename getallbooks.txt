@@ -1,0 +1,52 @@
+curl localhost:5000 
+
+        ID: 1
+        Título : Things Fall Apart
+        Autor  : Chinua Achebe
+        Reseñas: {}
+        -----------------------------
+        ID: 2
+        Título : Fairy tales
+        Autor  : Hans Christian Andersen
+        Reseñas: {}
+        -----------------------------
+        ID: 3
+        Título : The Divine Comedy
+        Autor  : Dante Alighieri
+        Reseñas: {}
+        -----------------------------
+        ID: 4
+        Título : The Epic Of Gilgamesh
+        Autor  : Unknown
+        Reseñas: {}
+        -----------------------------
+        ID: 5
+        Título : The Book Of Job
+        Autor  : Unknown
+        Reseñas: {}
+        -----------------------------
+        ID: 6
+        Título : One Thousand and One Nights
+        Autor  : Unknown
+        Reseñas: {}
+        -----------------------------
+        ID: 7
+        Título : Njál's Saga
+        Autor  : Unknown
+        Reseñas: {}
+        -----------------------------
+        ID: 8
+        Título : Pride and Prejudice
+        Autor  : Jane Austen
+        Reseñas: {}
+        -----------------------------
+        ID: 9
+        Título : Le Père Goriot
+        Autor  : Honoré de Balzac
+        Reseñas: {}
+        -----------------------------
+        ID: 10
+        Título : Molloy, Malone Dies, The Unnamable, the trilogy
+        Autor  : Samuel Beckett
+        Reseñas: {}
+        -----------------------------
